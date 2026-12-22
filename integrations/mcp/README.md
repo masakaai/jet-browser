@@ -1,4 +1,6 @@
 # Jet Browser MCP verifier
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-masakaai-jet-browser-d0fed6ff/badge.svg)](https://www.tensorblock.co/mcp/servers/github-masakaai-jet-browser-d0fed6ff)
+
 
 This local stdio server gives an MCP client one narrow way to verify Jet Browser. Its multi-platform package selects a native `linux/amd64` or `linux/arm64` image, disables browser networking, opens the image's local fixture, types through native input, checks the DOM, captures a fresh PNG, and cleans up.
 
